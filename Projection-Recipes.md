@@ -12,7 +12,7 @@ let g:rails_gem_projections = {
   \     "command": "admin",
   \     "affinity": "model",
   \     "alternate": "app/models/{}.rb",
-  \     "template": "ActiveAdmin.register {} do\nend"}}}
+  \     "template": "ActiveAdmin.register {} do\nend"}}
 }
 ```
 
