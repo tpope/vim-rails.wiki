@@ -6,16 +6,19 @@ to use them, consult `:help rails-projections`.
 
 ## Activeadmin
 ```viml
+let g:rails_gem_projections = {
   \ "activeadmin": {
   \   "app/admin/*.rb": {
   \     "command": "admin",
   \     "affinity": "model",
   \     "alternate": "app/models/{}.rb",
   \     "template": "ActiveAdmin.register {} do\nend"}}}
+}
 ```
 
 ## Fabrication
 ```viml
+let g:rails_gem_projections = {
   \ "fabrication": {
   \   "spec/fabricators/*_fabricator.rb": {
   \     "command": "fabricator",
@@ -24,4 +27,5 @@ to use them, consult `:help rails-projections`.
   \     "related": "db/schema.rb#{plural}",
   \     "test": "spec/models/{}_spec.rb",
   \     "template": "Fabricator :{} do\nend"}}
+}
 ```
