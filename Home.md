@@ -1,1 +1,1 @@
-Welcome to the vim-rails wiki!
+* [Projection Recipes](/tpope/vim-rails/wiki/Projection-Recipes)
