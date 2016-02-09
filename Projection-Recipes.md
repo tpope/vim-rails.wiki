@@ -29,3 +29,12 @@ let g:rails_gem_projections = {
   \     "template": "Fabricator :{} do\nend"}}
 }
 ```
+
+## FactoryGirl
+```viml
+let g:rails_projections = {
+  \ "spec/factories/*.rb": {
+  \   "command": "factory",
+  \   "affinity": "model"
+  \ }}
+```viml
