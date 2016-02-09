@@ -37,4 +37,4 @@ let g:rails_projections = {
   \   "command": "factory",
   \   "affinity": "model"
   \ }}
-```viml
+```
